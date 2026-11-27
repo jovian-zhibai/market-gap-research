@@ -38,6 +38,7 @@ python3 scripts/pain_ledger.py add --db market-research/pains.json \
   --source "G2 差评" --segment "谁/什么场景" \
   --freq 4 --intensity 4 --wtp 5 --reach 3 --build 4
 
+python3 scripts/pain_ledger.py list  --db market-research/pains.json   # 列出达到 18 分门槛的证据
 python3 scripts/pain_ledger.py stats  --db market-research/pains.json   # 看哪些痛点在复发
 python3 scripts/pain_ledger.py export --db market-research/pains.json --out pains.md
 ```
