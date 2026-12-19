@@ -68,3 +68,7 @@ cp -R market-gap-research ~/.doubao/agent_mode/workspace/.user_skills/
 ## License
 
 MIT
+
+---
+
+> 本行由 RevHive 端到端验证 PR 添加，验证完成后关闭本 PR。
